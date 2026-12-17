@@ -1,0 +1,29 @@
+# InfluenceIQ – Influencer Scoring & Brand Collaboration Manager
+
+InfluenceIQ is a Salesforce-based application designed to simplify and automate influencer evaluation, performance tracking, and brand collaboration management. The application helps organizations identify suitable influencers for marketing campaigns through data-driven scoring and intelligent recommendations rather than relying on manual evaluation.
+
+The system uses a configurable weighted scoring algorithm to evaluate influencers based on key performance metrics such as followers, engagement rate, likes, comments, shares, and views. These metrics are processed to generate influencer scores, enabling brands to compare and rank influencers effectively.
+
+InfluenceIQ provides an interactive leaderboard developed using Lightning Web Components (LWC), allowing users to filter influencers based on their niche, platform, and city. It also incorporates a campaign recommendation engine to assist brands in selecting suitable influencers for their marketing campaigns.
+
+The application leverages Apex classes, Apex triggers, Batch Apex, Queueable Apex, scheduled automation, and Salesforce Flows to streamline business processes, automate score recalculation, and maintain performance records. Reports and dashboards provide insights into influencer rankings, engagement trends, and campaign performance.
+
+**Key Features:**
+
+- Automated influencer scoring using a weighted scoring algorithm.
+- Configurable scoring weights and performance metrics.
+- Interactive influencer leaderboard with advanced filtering.
+- Automated scorecard generation and performance tracking.
+- Intelligent campaign and influencer recommendations.
+- Automated score recalculation using asynchronous Apex and scheduled processes.
+- Reports and dashboards for performance analysis.
+- Role-based access control using profiles and permission sets.
+- User-friendly Salesforce Lightning interface.
+
+**Technologies Used:**
+
+Salesforce Developer Edition, Apex, SOQL, Lightning Web Components (LWC), HTML, CSS, JavaScript, Salesforce Flows, Batch Apex, Queueable Apex, Salesforce Reports and Dashboards, and Visual Studio Code.
+
+**Project Objective:**
+
+The primary objective of InfluenceIQ is to improve the efficiency, accuracy, and transparency of influencer marketing by providing a centralized, scalable, and automated platform for influencer evaluation and brand collaboration. The application reduces manual effort, supports informed decision-making, and helps organizations optimize their influencer marketing strategies.
